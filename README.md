@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,055 · **Forks**: 1,329 · **Open issues**: 0 · **Contributors**: 75
+- **Stars**: 4,056 · **Forks**: 1,330 · **Open issues**: 0 · **Contributors**: 75
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 157 | 40 | 0 | 0 | 288 |
-| last60d | 2026-10-13 | 0 | 262 | 77 | 0 | 0 | 546 |
-| 90d | 2026-09-13 | 0 | 274 | 104 | 0 | 0 | 637 |
-| last180d | 2026-06-15 | 0 | 279 | 113 | 0 | 0 | 853 |
-| 360d | 2025-12-17 | 0 | 279 | 121 | 0 | 0 | 1418 |
-| last720d | 2024-12-22 | 0 | 280 | 130 | 0 | 0 | 1668 |
+| 30d | 2026-11-13 | 0 | 147 | 39 | 0 | 0 | 203 |
+| last60d | 2026-10-14 | 0 | 259 | 76 | 0 | 0 | 502 |
+| 90d | 2026-09-14 | 0 | 274 | 104 | 0 | 0 | 605 |
+| last180d | 2026-06-16 | 0 | 279 | 113 | 0 | 0 | 811 |
+| 360d | 2025-12-18 | 0 | 279 | 120 | 0 | 0 | 1410 |
+| last720d | 2024-12-23 | 0 | 280 | 130 | 0 | 0 | 1668 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for httpd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:22:46Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:22:51Z._
