@@ -14,7 +14,7 @@ x install httpd
 
 ## Code insight
 
-Total: **522,924** lines of code across **1773** files in the top 5 languages.
+Total: **522,926** lines of code across **1773** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,059 · **Forks**: 1,337 · **Open issues**: 0 · **Contributors**: 78
+- **Stars**: 4,059 · **Forks**: 1,339 · **Open issues**: 0 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 303 · **Open PRs**: 182 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35770
+- **Releases**: 0 · **Merged PRs**: 307 · **Open PRs**: 190 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35772
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 141 | 54 | 0 | 0 | 231 |
-| last60d | 2026-10-18 | 0 | 276 | 88 | 0 | 0 | 530 |
-| 90d | 2026-09-18 | 0 | 296 | 116 | 0 | 0 | 633 |
-| last180d | 2026-06-20 | 0 | 301 | 126 | 0 | 0 | 839 |
-| 360d | 2025-12-22 | 0 | 301 | 133 | 0 | 0 | 1438 |
-| last720d | 2024-12-27 | 0 | 302 | 143 | 0 | 0 | 1692 |
+| 30d | 2026-11-18 | 0 | 143 | 61 | 0 | 0 | 234 |
+| last60d | 2026-10-19 | 0 | 278 | 95 | 0 | 0 | 533 |
+| 90d | 2026-09-19 | 0 | 300 | 124 | 0 | 0 | 636 |
+| last180d | 2026-06-21 | 0 | 305 | 134 | 0 | 0 | 842 |
+| 360d | 2025-12-23 | 0 | 305 | 141 | 0 | 0 | 1441 |
+| last720d | 2024-12-28 | 0 | 306 | 151 | 0 | 0 | 1694 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for httpd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:11:55Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:28Z._
