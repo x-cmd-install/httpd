@@ -14,13 +14,13 @@ x install httpd
 
 ## Code insight
 
-Total: **522,926** lines of code across **1773** files in the top 5 languages.
+Total: **522,923** lines of code across **1773** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 238,673 | 46,102 | 37,957 | 396 |
 | Xml | 86,762 | 5,132 | 9,078 | 287 |
-| Forth | 85,903 | 2 | 14,507 | 257 |
+| Forth | 85,900 | 2 | 14,507 | 257 |
 | Python | 51,591 | 4,660 | 8,500 | 620 |
 | CHeader | 15,379 | 20,692 | 5,192 | 213 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,055 · **Forks**: 1,341 · **Open issues**: 0 · **Contributors**: 78
+- **Stars**: 4,056 · **Forks**: 1,340 · **Open issues**: 0 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 307 · **Open PRs**: 194 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35773
+- **Releases**: 0 · **Merged PRs**: 307 · **Open PRs**: 196 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35776
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 142 | 62 | 0 | 0 | 235 |
-| last60d | 2026-10-20 | 0 | 277 | 98 | 0 | 0 | 534 |
-| 90d | 2026-09-20 | 0 | 300 | 128 | 0 | 0 | 637 |
-| last180d | 2026-06-22 | 0 | 305 | 138 | 0 | 0 | 843 |
-| 360d | 2025-12-24 | 0 | 305 | 145 | 0 | 0 | 1442 |
-| last720d | 2024-12-29 | 0 | 306 | 154 | 0 | 0 | 1695 |
+| 30d | 2026-11-20 | 0 | 141 | 61 | 0 | 0 | 206 |
+| last60d | 2026-10-21 | 0 | 276 | 100 | 0 | 0 | 464 |
+| 90d | 2026-09-21 | 0 | 300 | 130 | 0 | 0 | 629 |
+| last180d | 2026-06-23 | 0 | 305 | 140 | 0 | 0 | 839 |
+| 360d | 2025-12-25 | 0 | 305 | 147 | 0 | 0 | 1445 |
+| last720d | 2024-12-30 | 0 | 306 | 156 | 0 | 0 | 1698 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for httpd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:41:41Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:19Z._
