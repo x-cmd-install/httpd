@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,056 · **Forks**: 1,340 · **Open issues**: 0 · **Contributors**: 78
+- **Stars**: 4,057 · **Forks**: 1,340 · **Open issues**: 0 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 307 · **Open PRs**: 196 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35776
+- **Releases**: 0 · **Merged PRs**: 308 · **Open PRs**: 199 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 141 | 61 | 0 | 0 | 206 |
-| last60d | 2026-10-21 | 0 | 276 | 100 | 0 | 0 | 464 |
-| 90d | 2026-09-21 | 0 | 300 | 130 | 0 | 0 | 629 |
-| last180d | 2026-06-23 | 0 | 305 | 140 | 0 | 0 | 839 |
-| 360d | 2025-12-25 | 0 | 305 | 147 | 0 | 0 | 1445 |
-| last720d | 2024-12-30 | 0 | 306 | 156 | 0 | 0 | 1698 |
+| 30d | 2026-11-21 | 0 | 139 | 64 | 0 | 0 | 207 |
+| last60d | 2026-10-22 | 0 | 275 | 100 | 0 | 0 | 465 |
+| 90d | 2026-09-22 | 0 | 301 | 133 | 0 | 0 | 630 |
+| last180d | 2026-06-24 | 0 | 306 | 143 | 0 | 0 | 840 |
+| 360d | 2025-12-26 | 0 | 306 | 150 | 0 | 0 | 1446 |
+| last720d | 2024-12-31 | 0 | 307 | 159 | 0 | 0 | 1699 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for httpd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:19Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:16:01Z._
