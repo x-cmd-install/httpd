@@ -14,15 +14,15 @@ x install httpd
 
 ## Code insight
 
-Total: **530,021** lines of code across **1799** files in the top 5 languages.
+Total: **530,714** lines of code across **1802** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 240,029 | 46,544 | 38,123 | 396 |
+| C | 240,356 | 46,585 | 38,180 | 397 |
 | Xml | 86,864 | 5,132 | 9,122 | 287 |
 | Forth | 85,900 | 2 | 14,507 | 257 |
-| Python | 57,182 | 5,178 | 9,175 | 646 |
-| CHeader | 15,428 | 20,884 | 5,209 | 213 |
+| Python | 57,536 | 5,186 | 9,215 | 648 |
+| CHeader | 15,433 | 20,893 | 5,210 | 213 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,056 · **Forks**: 1,355 · **Open issues**: 0 · **Contributors**: 87
+- **Stars**: 4,056 · **Forks**: 1,355 · **Open issues**: 0 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 355 · **Open PRs**: 264 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35832
+- **Releases**: 0 · **Merged PRs**: 362 · **Open PRs**: 262 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 35844
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 120 | 130 | 0 | 0 | 178 |
-| last60d | 2026-10-31 | 0 | 299 | 162 | 0 | 0 | 493 |
-| 90d | 2026-10-01 | 0 | 347 | 197 | 0 | 0 | 693 |
-| last180d | 2026-07-03 | 0 | 353 | 209 | 0 | 0 | 899 |
-| 360d | 2026-01-04 | 0 | 353 | 217 | 0 | 0 | 1519 |
-| last720d | 2025-01-09 | 0 | 354 | 225 | 0 | 0 | 1749 |
+| 30d | 2026-12-01 | 0 | 121 | 128 | 0 | 0 | 192 |
+| last60d | 2026-11-01 | 0 | 302 | 159 | 0 | 0 | 507 |
+| 90d | 2026-10-02 | 0 | 353 | 194 | 0 | 0 | 707 |
+| last180d | 2026-07-04 | 0 | 360 | 207 | 0 | 0 | 913 |
+| 360d | 2026-01-05 | 0 | 360 | 215 | 0 | 0 | 1533 |
+| last720d | 2025-01-10 | 0 | 361 | 223 | 0 | 0 | 1761 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for httpd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:54Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:14:13Z._
